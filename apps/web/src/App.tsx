@@ -154,6 +154,11 @@ export default function App() {
             <span>Sound is off until you play</span>
           </div>
           <div className="ledger-entries additional-exhibits">
+            <a href="/a-window-in-winter/">
+              <span>A Window in Winter</span>
+              <span>Wipe the fog from a bus window</span>
+              <span>Playable now</span>
+            </a>
             <a href="/keyboard/">
               <span>Mechanical Keyboard</span>
               <span>A keyboard to play with</span>

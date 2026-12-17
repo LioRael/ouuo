@@ -11,13 +11,14 @@ pnpm install --frozen-lockfile
 pnpm --filter @ouuo/web build
 ```
 
-| Site          | Build command from repository root        | Publish directory from repository root |
-| ------------- | ----------------------------------------- | -------------------------------------- |
-| Collection    | `pnpm --filter @ouuo/web build`           | `apps/web/dist`                        |
-| plonko        | `pnpm --filter @ouuo/plonko build`        | `apps/plonko/dist`                     |
-| Tiny Studio   | `pnpm --filter @ouuo/tiny-studio build`   | `apps/tiny-studio/dist`                |
-| Moon Receipt  | `pnpm --filter @ouuo/moon-receipt build`  | `apps/moon-receipt/dist`               |
-| Pocket Arcade | `pnpm --filter @ouuo/pocket-arcade build` | `apps/pocket-arcade/dist`              |
+| Site               | Build command from repository root             | Publish directory from repository root |
+| ------------------ | ---------------------------------------------- | -------------------------------------- |
+| Collection         | `pnpm --filter @ouuo/web build`                | `apps/web/dist`                        |
+| A Window in Winter | `pnpm --filter @ouuo/a-window-in-winter build` | `apps/a-window-in-winter/dist`         |
+| plonko             | `pnpm --filter @ouuo/plonko build`             | `apps/plonko/dist`                     |
+| Tiny Studio        | `pnpm --filter @ouuo/tiny-studio build`        | `apps/tiny-studio/dist`                |
+| Moon Receipt       | `pnpm --filter @ouuo/moon-receipt build`       | `apps/moon-receipt/dist`               |
+| Pocket Arcade      | `pnpm --filter @ouuo/pocket-arcade build`      | `apps/pocket-arcade/dist`              |
 
 `pnpm build` builds all sites through Turbo. Deploy only the selected site's `dist` contents, not the workspace, source directory or `node_modules`.
 
@@ -30,13 +31,13 @@ pnpm install --frozen-lockfile
 pnpm build:pages
 ```
 
-Publish the root `dist` directory. The collection is built to `dist/index.html` at `/`. Standalone builds are published at `/plonko/`, `/keyboard/`, `/moon-receipt/`, `/pocket-arcade/` and `/tiny-studio/`, each with its own asset prefix. Tiny Studio is a nonplayable workshop preview. Leave `VITE_HOME_URL` unset so exhibit home links return to the collection.
+Publish the root `dist` directory. The collection is built to `dist/index.html` at `/`. Standalone builds are published at `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, `/keyboard/`, `/pocket-arcade/` and `/tiny-studio/`, each with its own asset prefix. Tiny Studio is a nonplayable workshop preview. Leave `VITE_HOME_URL` unset so exhibit home links return to the collection.
 
 ## One collection site
 
 Publish `apps/web/dist` at the origin root. The collection bundles the exhibit code as lazy chunks; it does not need the other apps deployed separately.
 
-Configure the static host to serve existing assets normally and rewrite unmatched page paths to `/index.html` with status 200. At minimum, direct requests and reloads for `/plonko/`, the compatible legacy `/glass-piano/` route, `/tiny-studio/`, `/moon-receipt/` and `/pocket-arcade/` must reach the collection entry. Do not rewrite missing `/assets/*` files to HTML, which conceals broken asset deployments.
+Configure the static host to serve existing assets normally and rewrite unmatched page paths to `/index.html` with status 200. At minimum, direct requests and reloads for `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, the compatible legacy `/glass-piano/` route, `/tiny-studio/` and `/pocket-arcade/` must reach the collection entry. Do not rewrite missing `/assets/*` files to HTML, which conceals broken asset deployments.
 
 Leave `VITE_HOME_URL` unset for the collection so home links return to `/`. The workshop apps remain nonplayable even when their pages are deployed.
 
@@ -49,7 +50,7 @@ Each app can be built and hosted at its own origin root. Set the collection URL 
 VITE_HOME_URL=https://collection.example/ pnpm --filter @ouuo/plonko build
 ```
 
-Use the equivalent command for `tiny-studio`, `moon-receipt` or `pocket-arcade`, then publish its directory from the table. `VITE_HOME_URL` changes the brand and workshop back links. Without it, `/` means the standalone site's own root, not the collection.
+Use the equivalent command for `tiny-studio` or `pocket-arcade`, then publish its directory from the table. `VITE_HOME_URL` changes the brand and workshop back links. Without it, `/` means the standalone site's own root, not the collection.
 
 Vite embeds `VITE_*` values in client assets. They are public, not secrets. Configure the value in each hosting environment and rebuild after changing it. Turbo's build task includes `VITE_HOME_URL` in its cache inputs. It is not a runtime setting, an asset-prefix setting or a way to make collection links open external exhibit domains.
 
@@ -59,7 +60,7 @@ Current Vite configs and links assume root hosting. Subdirectory hosting require
 
 Create a project for each site you want to publish, using the same repository:
 
-1. Set the project's Root Directory to `apps/web`, `apps/plonko`, `apps/tiny-studio`, `apps/moon-receipt` or `apps/pocket-arcade`.
+1. Set the project's Root Directory to `apps/web`, `apps/plonko`, `apps/tiny-studio` or `apps/pocket-arcade`.
 2. Enable access to source files outside that Root Directory so workspace dependencies under `packages/` and sibling apps can be bundled.
 3. Use the repository's pinned pnpm and a workspace-root `pnpm install --frozen-lockfile`. Do not copy an app into an isolated project before installation. If overriding installation explicitly from an app root, use `cd ../.. && pnpm install --frozen-lockfile`.
 4. The app's `vercel.json` supplies its filtered build command and app-relative output directory `dist`. The collection config also supplies its SPA rewrite.
