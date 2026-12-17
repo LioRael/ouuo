@@ -8,11 +8,13 @@ const Winter = lazy(() => import('@ouuo/a-window-in-winter'))
 const Piano = lazy(() => import('@ouuo/plonko'))
 const Studio = lazy(() => import('@ouuo/tiny-studio'))
 const Arcade = lazy(() => import('@ouuo/pocket-arcade'))
+const MoonReceipt = lazy(() => import('@ouuo/moon-receipt'))
 const path = window.location.pathname
   .replace(/\/$/, '')
   .replace(/^\/glass-piano$/, '/plonko')
 const titles: Record<string, string> = {
   '/a-window-in-winter': 'A Window in Winter · ouuo',
+  '/moon-receipt': 'Moon Receipt · ouuo',
   '/plonko': 'plonko · ouuo',
   '/tiny-studio': 'Tiny Studio · ouuo workshop',
   '/pocket-arcade': 'Pocket Arcade · ouuo',
@@ -51,6 +53,8 @@ const exhibit =
     <Studio />
   ) : path === '/pocket-arcade' ? (
     <Arcade />
+  ) : path === '/moon-receipt' ? (
+    <MoonReceipt />
   ) : path === '' ? (
     <App />
   ) : (

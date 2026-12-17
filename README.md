@@ -13,6 +13,7 @@ ouuo is an open-source collection of browser instruments and digital toys. Start
 | [plonko](apps/plonko/README.md)                | Implemented playable work      | `/plonko/`             |
 | [Tiny Studio](apps/tiny-studio/README.md)      | Nonplayable workshop entrance  | `/tiny-studio/`        |
 | [Pocket Arcade](apps/pocket-arcade/README.md)  | Playable experimental handheld | `/pocket-arcade/`      |
+| [Moon Receipt](apps/moon-receipt/README.md)    | Interactive paper study        | `/moon-receipt/`       |
 | [Mechanical Keyboard](apps/keyboard/)          | Playable keyboard exhibit      | `/keyboard/`           |
 
 plonko includes free play, listen and challenge modes, keyboard and touch input, sustain, volume, mute, key labels and settings. Pocket Arcade includes Rhythm Rush, Pixel Racer, and Mini Puzzle. Mechanical Keyboard is a playable keyboard exhibit; Tiny Studio is still a nonplayable workshop preview. The production site is [ouuo.dev](https://ouuo.dev/).
@@ -28,7 +29,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio) 5176 (Pocket Arcade), 5177 (Mechanical Keyboard) and 5179 (A Window in Winter). Ports are strict: stop the conflicting process if a port is occupied.
+Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio), 5176 (Pocket Arcade), 5177 (Mechanical Keyboard), 5178 (Moon Receipt) and 5179 (A Window in Winter). Ports are strict: stop the conflicting process if a port is occupied.
 
 To run only the collection and its lazy-loaded exhibits:
 
