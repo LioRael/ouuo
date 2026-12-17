@@ -164,6 +164,11 @@ export default function App() {
               <span>A little world you can hold</span>
               <span>Playable study</span>
             </a>
+            <a href="/moon-receipt/">
+              <span>Moon Receipt</span>
+              <span>Fold a late-night receipt</span>
+              <span>Playable now</span>
+            </a>
           </div>
         </section>
 

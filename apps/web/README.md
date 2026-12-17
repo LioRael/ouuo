@@ -1,6 +1,6 @@
 # ouuo collection
 
-The collection website presents plonko and two explicitly nonplayable workshop entrances. It lazy-imports each exhibit's workspace `App` export, so one deployment serves the whole collection without separate exhibit servers.
+The collection website lazy-loads plonko, Pocket Arcade, Moon Receipt and the Tiny Studio workshop from their workspace exports. The keyboard link uses the standalone build in the Pages deployment.
 
 ## Develop
 
@@ -11,7 +11,7 @@ pnpm install --frozen-lockfile
 pnpm --filter @ouuo/web dev
 ```
 
-Open `http://localhost:5173`. Routes are `/`, `/plonko/`, `/tiny-studio/` and `/pocket-arcade/`. Existing `/glass-piano/` links still open plonko. There is no public deployment URL yet.
+Open `http://localhost:5173`. Routes are `/`, `/plonko/`, `/tiny-studio/`, `/moon-receipt/` and `/pocket-arcade/`. Existing `/glass-piano/` links still open plonko.
 
 ## Build and deploy
 

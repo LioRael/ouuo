@@ -12,6 +12,7 @@ ouuo is an open-source collection of browser instruments and digital toys. Start
 | [plonko](apps/plonko/README.md)               | Implemented playable work      | `/plonko/`        |
 | [Tiny Studio](apps/tiny-studio/README.md)     | Nonplayable workshop entrance  | `/tiny-studio/`   |
 | [Pocket Arcade](apps/pocket-arcade/README.md) | Playable experimental handheld | `/pocket-arcade/` |
+| [Moon Receipt](apps/moon-receipt/README.md)   | Interactive paper study        | `/moon-receipt/`  |
 | [Mechanical Keyboard](apps/keyboard/)         | Playable keyboard exhibit      | `/keyboard/`      |
 
 plonko includes free play, listen and challenge modes, keyboard and touch input, sustain, volume, mute, key labels and settings. Pocket Arcade includes Rhythm Rush, Pixel Racer, and Mini Puzzle. Mechanical Keyboard is a playable keyboard exhibit; Tiny Studio is still a nonplayable workshop preview. The production site is [ouuo.dev](https://ouuo.dev/).
@@ -27,7 +28,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio) and 5176 (Pocket Arcade). Ports are strict: stop the conflicting process if a port is occupied.
+Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio) 5176 (Pocket Arcade), 5177 (Mechanical Keyboard) and 5178 (Moon Receipt). Ports are strict: stop the conflicting process if a port is occupied.
 
 To run only the collection and its lazy-loaded exhibits:
 
@@ -63,10 +64,10 @@ These are commands to run, not a claim that the current checkout passed them. Se
 
 ## Project guide
 
-- [Architecture](docs/ARCHITECTURE.md): four Vite React apps, workspace packages, audio and timing ownership.
+- [Architecture](docs/ARCHITECTURE.md): Vite React apps, workspace packages, audio and timing ownership.
 - [UI SDK](docs/UI-SDK.md): how `@ui-sdk/react` and `@ui-sdk/core` 0.1.0-beta.2 fit the project.
 - [Design](docs/DESIGN.md): gallery materials, typography and motion rationale.
-- [Deployment](docs/DEPLOYMENT.md): one collection or four separate static sites.
+- [Deployment](docs/DEPLOYMENT.md): one collection or separate static sites.
 - [Roadmap](docs/ROADMAP.md): future work with checkable completion criteria.
 
 Screenshot locations are reserved for verified captures: [`docs/media/collection.png`](docs/media/collection.png) and [`docs/media/plonko.png`](docs/media/plonko.png). They may be absent until browser verification and capture finish.
