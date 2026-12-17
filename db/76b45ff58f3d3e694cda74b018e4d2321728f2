@@ -1,0 +1,75 @@
+README.md
+  s_5a02817cb81757::t_5f741f36cfea42 9-17,32
+apps/a-window-in-winter/README.md
+  s_5a02817cb81757::t_51b7182ac75b16 1-9
+apps/a-window-in-winter/index.html
+  s_5a02817cb81757::t_cf2f73ff30e808 1-18
+apps/a-window-in-winter/package.json
+  s_5a02817cb81757::t_1d4b33d29dbd18 1-18
+apps/a-window-in-winter/src/App.tsx
+  s_5a02817cb81757::t_6368a6b69a3041 1-35
+apps/a-window-in-winter/src/blur.glsl
+  s_5a02817cb81757::t_e7f5ca287fca6a 1-13
+apps/a-window-in-winter/src/contact.glsl
+  s_5a02817cb81757::t_18a057b4811972 1-27
+apps/a-window-in-winter/src/evolve.glsl
+  s_5a02817cb81757::t_afd994f0a2adc8 1-7
+apps/a-window-in-winter/src/glass.glsl
+  s_5a02817cb81757::t_7ae27eee323280 1-107
+apps/a-window-in-winter/src/main.tsx
+  s_5a02817cb81757::t_7917517f75bd49 1-9
+apps/a-window-in-winter/src/segmentVS.glsl
+  s_5a02817cb81757::t_fc8b45c8d74813 1-14
+apps/a-window-in-winter/src/vertex.glsl
+  s_5a02817cb81757::t_f92fe5e1b1916d 1-6
+apps/a-window-in-winter/src/winter.css
+  s_5a02817cb81757::t_2f305618787bad 1-33
+apps/a-window-in-winter/src/winter.ts
+  s_5a02817cb81757::t_50f2f3520be9b9 1-665
+apps/a-window-in-winter/tsconfig.json
+  s_5a02817cb81757::t_21e9ea47b9c5cf 1
+apps/a-window-in-winter/vercel.json
+  s_5a02817cb81757::t_30cbc0b990ff24 1-5
+apps/a-window-in-winter/vite.config.ts
+  s_5a02817cb81757::t_75444e8b7b14a7 1-7
+apps/web/README.md
+  s_376ee1020f4ca1::t_55a62531b4e009 3,14
+apps/web/package.json
+  s_5a02817cb81757::t_81f3ef4fd0c13b 12
+apps/web/src/App.tsx
+  s_5a02817cb81757::t_0a4054c19d9ac8 157-161
+apps/web/src/main.tsx
+  s_5a02817cb81757::t_9e4144824ab66f 7,16,48-50
+docs/DEPLOYMENT.md
+  s_5a02817cb81757::t_fa24d20633aeb7 14-21,34,40
+package.json
+  s_5a02817cb81757::t_00d0dcc8fbb91e 13,27
+pnpm-lock.yaml
+  s_5a02817cb81757::t_81212b404f387b 209-217,323-325
+tests/winter.spec.ts
+  s_5a02817cb81757::t_2f40f57aba3b6c 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "db76b45ff58f3d3e694cda74b018e4d2321728f2",
+  "prompts": {},
+  "sessions": {
+    "s_376ee1020f4ca1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-c318-7790-9286-a1a82c44a597",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    },
+    "s_5a02817cb81757": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-fa4f-7400-813c-ec8c3b1e9a0f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
