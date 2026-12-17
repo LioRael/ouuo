@@ -1,0 +1,65 @@
+README.md
+  s_376ee1020f4ca1::t_f3b5bb6057d3a4 17,33
+apps/moon-receipt/README.md
+  s_376ee1020f4ca1::t_77faabc6d11c42 1-25
+apps/moon-receipt/index.html
+  s_376ee1020f4ca1::t_7ee71359690a6f 1-24
+apps/moon-receipt/package.json
+  s_376ee1020f4ca1::t_d9884880722df8 1-25
+apps/moon-receipt/src/App.tsx
+  s_376ee1020f4ca1::t_3d9152164a1910 1-102
+apps/moon-receipt/src/fonts/OFL.txt
+  s_376ee1020f4ca1::t_de9aaaf433304b 1-94
+apps/moon-receipt/src/ink.ts
+  s_376ee1020f4ca1::t_d4a10d2f3bfd31 1-165
+apps/moon-receipt/src/interaction.ts
+  s_376ee1020f4ca1::t_918a0c3cdd6f80 1-193
+apps/moon-receipt/src/main.tsx
+  s_376ee1020f4ca1::t_fca682dbe943b8 1-10
+apps/moon-receipt/src/receipt.css
+  s_376ee1020f4ca1::t_9d5bb0332500cb 1-159
+apps/moon-receipt/src/scene.ts
+  s_376ee1020f4ca1::t_64f849ee4823ec 1-99
+apps/moon-receipt/src/shaders.ts
+  s_376ee1020f4ca1::t_42c8a30d1a944f 1-103
+apps/moon-receipt/src/sheet.ts
+  s_376ee1020f4ca1::t_f48e93dfd73765 1-138
+apps/moon-receipt/tsconfig.json
+  s_376ee1020f4ca1::t_e7cffeaa741d24 1
+apps/moon-receipt/vercel.json
+  s_376ee1020f4ca1::t_270f324d94aec0 1-5
+apps/moon-receipt/vite.config.ts
+  s_376ee1020f4ca1::t_7a80619e43004a 1-7
+apps/web/README.md
+  s_376ee1020f4ca1::t_5a890258a25037 3,14
+apps/web/package.json
+  s_376ee1020f4ca1::t_04d51727268629 13
+apps/web/src/App.tsx
+  s_376ee1020f4ca1::t_b288954daa94d4 177-181
+apps/web/src/main.tsx
+  s_376ee1020f4ca1::t_f7d0585c2490e5 12,18,60-61
+docs/DEPLOYMENT.md
+  s_376ee1020f4ca1::t_4502d550313412 20,35,41
+package.json
+  s_376ee1020f4ca1::t_7cb260aa3de2bd 13
+pnpm-lock.yaml
+  s_376ee1020f4ca1::t_e6cbc62670c287 243-267,351-353
+tests/moon-receipt.spec.ts
+  s_376ee1020f4ca1::t_5a0b95dbcb225d 1-115
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "de6441054be12b995dfa3b2602c36f84fb1e3bc4",
+  "prompts": {},
+  "sessions": {
+    "s_376ee1020f4ca1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-c318-7790-9286-a1a82c44a597",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
