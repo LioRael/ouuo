@@ -1,0 +1,74 @@
+apps/a-window-in-winter/src/winter.ts
+  s_5a02817cb81757::t_4153076dd77167 1-116,118-665
+  s_5a02817cb81757::t_e5455d1ac37c84 117
+docs/DEPLOYMENT.md
+  s_5a02817cb81757::t_4153076dd77167 14-20
+  s_5a02817cb81757::t_89ba944a256ff2 33,39
+apps/a-window-in-winter/tsconfig.json
+  s_5a02817cb81757::t_89ba944a256ff2 1
+apps/a-window-in-winter/package.json
+  s_5a02817cb81757::t_89ba944a256ff2 1-18
+apps/a-window-in-winter/src/segmentVS.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-14
+apps/web/src/App.tsx
+  s_5a02817cb81757::t_89ba944a256ff2 157-161
+apps/a-window-in-winter/src/vertex.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-6
+apps/a-window-in-winter/src/App.tsx
+  s_5a02817cb81757::t_89ba944a256ff2 1-5,35
+  s_5a02817cb81757::t_4153076dd77167 6-9,11,13-34
+  s_5a02817cb81757::t_9885b89ce1f478 10,12
+apps/a-window-in-winter/src/winter.css
+  s_5a02817cb81757::t_4153076dd77167 4-9,12-33
+  s_5a02817cb81757::t_89ba944a256ff2 1-3,10-11
+apps/a-window-in-winter/src/main.tsx
+  s_5a02817cb81757::t_89ba944a256ff2 1-9
+apps/web/src/main.tsx
+  s_5a02817cb81757::t_89ba944a256ff2 7,15,46-48
+package.json
+  s_5a02817cb81757::t_89ba944a256ff2 13
+apps/web/README.md
+  s_5a02817cb81757::t_89ba944a256ff2 3
+  s_5a02817cb81757::t_49edde4c72d4da 14
+README.md
+  s_5a02817cb81757::t_89ba944a256ff2 12,31
+  s_5a02817cb81757::t_4153076dd77167 9-11,13-16
+apps/a-window-in-winter/src/blur.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-13
+apps/a-window-in-winter/index.html
+  s_5a02817cb81757::t_89ba944a256ff2 1-18
+apps/a-window-in-winter/src/contact.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-27
+apps/a-window-in-winter/vite.config.ts
+  s_5a02817cb81757::t_89ba944a256ff2 1-7
+apps/a-window-in-winter/src/evolve.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-7
+apps/a-window-in-winter/vercel.json
+  s_5a02817cb81757::t_89ba944a256ff2 1-5
+apps/a-window-in-winter/src/glass.glsl
+  s_5a02817cb81757::t_4153076dd77167 1-107
+apps/web/package.json
+  s_5a02817cb81757::t_89ba944a256ff2 12
+apps/a-window-in-winter/README.md
+  s_5a02817cb81757::t_309fdb7d6ec8a2 1-9
+pnpm-lock.yaml
+  s_5a02817cb81757::t_8124d67f082fce 206-214,299-301
+tests/winter.spec.ts
+  s_5a02817cb81757::t_ebedf3b7b9e1fb 1-67
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4241a1bbecfb926f1b92957debf24874a97b1535",
+  "prompts": {},
+  "sessions": {
+    "s_5a02817cb81757": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-fa4f-7400-813c-ec8c3b1e9a0f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
