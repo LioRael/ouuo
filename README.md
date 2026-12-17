@@ -12,6 +12,7 @@ ouuo is an open-source collection of browser instruments and digital toys. Start
 | [A Window in Winter](apps/a-window-in-winter/) | Interactive winter streetscape | `/a-window-in-winter/` |
 | [plonko](apps/plonko/README.md)                | Implemented playable work      | `/plonko/`             |
 | [Tiny Studio](apps/tiny-studio/README.md)      | Nonplayable workshop entrance  | `/tiny-studio/`        |
+| [Peel the Aurora](apps/peel-the-aurora/)       | Interactive WebGPU foil        | `/peel-the-aurora/`    |
 | [Pocket Arcade](apps/pocket-arcade/README.md)  | Playable experimental handheld | `/pocket-arcade/`      |
 | [Moon Receipt](apps/moon-receipt/README.md)    | Interactive paper study        | `/moon-receipt/`       |
 | [Mechanical Keyboard](apps/keyboard/)          | Playable keyboard exhibit      | `/keyboard/`           |

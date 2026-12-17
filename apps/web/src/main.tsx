@@ -6,6 +6,7 @@ import App from './App'
 
 const Winter = lazy(() => import('@ouuo/a-window-in-winter'))
 const Piano = lazy(() => import('@ouuo/plonko'))
+const Aurora = lazy(() => import('@ouuo/peel-the-aurora'))
 const Studio = lazy(() => import('@ouuo/tiny-studio'))
 const Arcade = lazy(() => import('@ouuo/pocket-arcade'))
 const MoonReceipt = lazy(() => import('@ouuo/moon-receipt'))
@@ -16,6 +17,7 @@ const titles: Record<string, string> = {
   '/a-window-in-winter': 'A Window in Winter · ouuo',
   '/moon-receipt': 'Moon Receipt · ouuo',
   '/plonko': 'plonko · ouuo',
+  '/peel-the-aurora': 'Peel the Aurora · ouuo',
   '/tiny-studio': 'Tiny Studio · ouuo workshop',
   '/pocket-arcade': 'Pocket Arcade · ouuo',
 }
@@ -51,6 +53,8 @@ const exhibit =
     <Piano />
   ) : path === '/tiny-studio' ? (
     <Studio />
+  ) : path === '/peel-the-aurora' ? (
+    <Aurora />
   ) : path === '/pocket-arcade' ? (
     <Arcade />
   ) : path === '/moon-receipt' ? (

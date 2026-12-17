@@ -164,6 +164,11 @@ export default function App() {
               <span>A keyboard to play with</span>
               <span>Playable now</span>
             </a>
+            <a href="/peel-the-aurora/">
+              <span>Peel the Aurora</span>
+              <span>Uncover the northern lights</span>
+              <span>WebGPU</span>
+            </a>
             <a href="/pocket-arcade/">
               <span>Pocket Arcade</span>
               <span>A little world you can hold</span>

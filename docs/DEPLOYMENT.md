@@ -18,6 +18,7 @@ pnpm --filter @ouuo/web build
 | plonko             | `pnpm --filter @ouuo/plonko build`             | `apps/plonko/dist`                     |
 | Tiny Studio        | `pnpm --filter @ouuo/tiny-studio build`        | `apps/tiny-studio/dist`                |
 | Moon Receipt       | `pnpm --filter @ouuo/moon-receipt build`       | `apps/moon-receipt/dist`               |
+| Peel the Aurora    | `pnpm --filter @ouuo/peel-the-aurora build`    | `apps/peel-the-aurora/dist`            |
 | Pocket Arcade      | `pnpm --filter @ouuo/pocket-arcade build`      | `apps/pocket-arcade/dist`              |
 
 `pnpm build` builds all sites through Turbo. Deploy only the selected site's `dist` contents, not the workspace, source directory or `node_modules`.
@@ -31,13 +32,13 @@ pnpm install --frozen-lockfile
 pnpm build:pages
 ```
 
-Publish the root `dist` directory. The collection is built to `dist/index.html` at `/`. Standalone builds are published at `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, `/keyboard/`, `/pocket-arcade/` and `/tiny-studio/`, each with its own asset prefix. Tiny Studio is a nonplayable workshop preview. Leave `VITE_HOME_URL` unset so exhibit home links return to the collection.
+Publish the root `dist` directory. The collection is built to `dist/index.html` at `/`. Standalone builds are published at `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, `/peel-the-aurora/`, `/keyboard/`, `/pocket-arcade/` and `/tiny-studio/`, each with its own asset prefix. Tiny Studio is a nonplayable workshop preview. Leave `VITE_HOME_URL` unset so exhibit home links return to the collection.
 
 ## One collection site
 
 Publish `apps/web/dist` at the origin root. The collection bundles the exhibit code as lazy chunks; it does not need the other apps deployed separately.
 
-Configure the static host to serve existing assets normally and rewrite unmatched page paths to `/index.html` with status 200. At minimum, direct requests and reloads for `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, the compatible legacy `/glass-piano/` route, `/tiny-studio/` and `/pocket-arcade/` must reach the collection entry. Do not rewrite missing `/assets/*` files to HTML, which conceals broken asset deployments.
+Configure the static host to serve existing assets normally and rewrite unmatched page paths to `/index.html` with status 200. At minimum, direct requests and reloads for `/moon-receipt/`, `/a-window-in-winter/`, `/plonko/`, `/peel-the-aurora/`, the compatible legacy `/glass-piano/` route, `/tiny-studio/` and `/pocket-arcade/` must reach the collection entry. Do not rewrite missing `/assets/*` files to HTML, which conceals broken asset deployments.
 
 Leave `VITE_HOME_URL` unset for the collection so home links return to `/`. The workshop apps remain nonplayable even when their pages are deployed.
 
