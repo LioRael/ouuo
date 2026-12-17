@@ -6,13 +6,14 @@ ouuo is an open-source collection of browser instruments and digital toys. Start
 
 ## What's here
 
-| App                                           | Status                         | Collection route  |
-| --------------------------------------------- | ------------------------------ | ----------------- |
-| [Web](apps/web/README.md)                     | Collection website             | `/`               |
-| [plonko](apps/plonko/README.md)               | Implemented playable work      | `/plonko/`        |
-| [Tiny Studio](apps/tiny-studio/README.md)     | Nonplayable workshop entrance  | `/tiny-studio/`   |
-| [Pocket Arcade](apps/pocket-arcade/README.md) | Playable experimental handheld | `/pocket-arcade/` |
-| [Mechanical Keyboard](apps/keyboard/)         | Playable keyboard exhibit      | `/keyboard/`      |
+| App                                               | Status                         | Collection route    |
+| ------------------------------------------------- | ------------------------------ | ------------------- |
+| [Web](apps/web/README.md)                         | Collection website             | `/`                 |
+| [plonko](apps/plonko/README.md)                   | Implemented playable work      | `/plonko/`          |
+| [Tiny Studio](apps/tiny-studio/README.md)         | Nonplayable workshop entrance  | `/tiny-studio/`     |
+| [Peel the Aurora](apps/peel-the-aurora/README.md) | Interactive WebGPU foil        | `/peel-the-aurora/` |
+| [Pocket Arcade](apps/pocket-arcade/README.md)     | Playable experimental handheld | `/pocket-arcade/`   |
+| [Mechanical Keyboard](apps/keyboard/)             | Playable keyboard exhibit      | `/keyboard/`        |
 
 plonko includes free play, listen and challenge modes, keyboard and touch input, sustain, volume, mute, key labels and settings. Pocket Arcade includes Rhythm Rush, Pixel Racer, and Mini Puzzle. Mechanical Keyboard is a playable keyboard exhibit; Tiny Studio is still a nonplayable workshop preview. The production site is [ouuo.dev](https://ouuo.dev/).
 

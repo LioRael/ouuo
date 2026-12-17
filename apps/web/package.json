@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
+    "@ouuo/peel-the-aurora": "workspace:*",
     "@ouuo/plonko": "workspace:*",
     "@ouuo/pocket-arcade": "workspace:*",
     "@ouuo/shared": "workspace:*",

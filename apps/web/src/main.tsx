@@ -5,6 +5,7 @@ import '@ouuo/shared/base.css'
 import App from './App'
 
 const Piano = lazy(() => import('@ouuo/plonko'))
+const Aurora = lazy(() => import('@ouuo/peel-the-aurora'))
 const Studio = lazy(() => import('@ouuo/tiny-studio'))
 const Arcade = lazy(() => import('@ouuo/pocket-arcade'))
 const path = window.location.pathname
@@ -12,6 +13,7 @@ const path = window.location.pathname
   .replace(/^\/glass-piano$/, '/plonko')
 const titles: Record<string, string> = {
   '/plonko': 'plonko · ouuo',
+  '/peel-the-aurora': 'Peel the Aurora · ouuo',
   '/tiny-studio': 'Tiny Studio · ouuo workshop',
   '/pocket-arcade': 'Pocket Arcade · ouuo',
 }
@@ -45,6 +47,8 @@ const exhibit =
     <Piano />
   ) : path === '/tiny-studio' ? (
     <Studio />
+  ) : path === '/peel-the-aurora' ? (
+    <Aurora />
   ) : path === '/pocket-arcade' ? (
     <Arcade />
   ) : path === '' ? (
