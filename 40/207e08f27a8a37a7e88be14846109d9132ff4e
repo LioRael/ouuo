@@ -1,0 +1,89 @@
+README.md
+  s_376ee1020f4ca1::t_1f1bb538b19b38 9-16
+apps/peel-the-aurora/README.md
+  s_376ee1020f4ca1::t_b2294cca52a311 1-17
+apps/peel-the-aurora/index.html
+  s_016f7a54fb8a89::t_1a971ac07f5478 1-21
+apps/peel-the-aurora/package.json
+  s_c7d400230ec4b3::t_fd8942c366308e 1-22
+apps/peel-the-aurora/src/App.tsx
+  s_016f7a54fb8a89::t_8a8a121888a905 1-76
+apps/peel-the-aurora/src/common.wgsl
+  s_376ee1020f4ca1::t_419cd647668776 1-39
+apps/peel-the-aurora/src/foil.wgsl
+  s_376ee1020f4ca1::t_5426b79cf36b0f 1-135
+apps/peel-the-aurora/src/main.tsx
+  s_c7d400230ec4b3::t_69b5aa11af03c2 1-10
+apps/peel-the-aurora/src/motion.test.ts
+  s_016f7a54fb8a89::t_9975a02541b262 1-16
+apps/peel-the-aurora/src/motion.ts
+  s_016f7a54fb8a89::t_21b30ae3ba3b1c 1-30
+apps/peel-the-aurora/src/player.ts
+  s_5a02817cb81757::t_5edd83847f2c82 1-288
+apps/peel-the-aurora/src/sky.wgsl
+  s_376ee1020f4ca1::t_ff5bf68072bf4d 1-88
+apps/peel-the-aurora/src/style.css
+  s_016f7a54fb8a89::t_2cfca843602bca 1-59
+apps/peel-the-aurora/tsconfig.json
+  s_c7d400230ec4b3::t_5b997ea17b95ac 1
+apps/peel-the-aurora/vite.config.ts
+  s_376ee1020f4ca1::t_a3a3def8170888 1-8
+apps/web/package.json
+  s_c7d400230ec4b3::t_6d62929f49d6e0 12
+apps/web/src/App.tsx
+  s_376ee1020f4ca1::t_1e3e02a68767e1 162-166
+apps/web/src/main.tsx
+  s_376ee1020f4ca1::t_be8280f4a7278c 8,16,50-51
+apps/web/vite.config.ts
+  s_376ee1020f4ca1::t_540be3df5efea0 1,6
+docs/DEPLOYMENT.md
+  s_376ee1020f4ca1::t_fb29279f2b950f 14-20,33,39
+package.json
+  s_c7d400230ec4b3::t_694014d11c549c 13,23
+pnpm-lock.yaml
+  s_376ee1020f4ca1::t_e9f3f917f2653a 181-183,234-254,314-316,386-393,864-883,914-916,928-936,1048-1050,1084-1087,1098-1101,1165-1173,1258-1263,1269-1271,1303-1311,1583-1609,1626-1627,1634-1637,1712-1713,1754-1757,1764-1765,1857-1874,1907-1915,1917-1918
+pnpm-workspace.yaml
+  s_376ee1020f4ca1::t_7829b0b7ea0d44 4-7
+tests/peel-the-aurora.spec.ts
+  s_016f7a54fb8a89::t_8d56039543a2bf 1-59
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "40207e08f27a8a37a7e88be14846109d9132ff4e",
+  "prompts": {},
+  "sessions": {
+    "s_016f7a54fb8a89": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2830a-de99-7bf0-9229-ef508eca5f40",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    },
+    "s_376ee1020f4ca1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-c318-7790-9286-a1a82c44a597",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    },
+    "s_5a02817cb81757": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854a-fa4f-7400-813c-ec8c3b1e9a0f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    },
+    "s_c7d400230ec4b3": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28558-cdfc-78d1-be14-97cd449f2fa5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
