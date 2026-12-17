@@ -6,14 +6,15 @@ ouuo is an open-source collection of browser instruments and digital toys. Start
 
 ## What's here
 
-| App                                               | Status                         | Collection route    |
-| ------------------------------------------------- | ------------------------------ | ------------------- |
-| [Web](apps/web/README.md)                         | Collection website             | `/`                 |
-| [plonko](apps/plonko/README.md)                   | Implemented playable work      | `/plonko/`          |
-| [Tiny Studio](apps/tiny-studio/README.md)         | Nonplayable workshop entrance  | `/tiny-studio/`     |
-| [Peel the Aurora](apps/peel-the-aurora/README.md) | Interactive WebGPU foil        | `/peel-the-aurora/` |
-| [Pocket Arcade](apps/pocket-arcade/README.md)     | Playable experimental handheld | `/pocket-arcade/`   |
-| [Mechanical Keyboard](apps/keyboard/)             | Playable keyboard exhibit      | `/keyboard/`        |
+| App                                            | Status                         | Collection route       |
+| ---------------------------------------------- | ------------------------------ | ---------------------- |
+| [Web](apps/web/README.md)                      | Collection website             | `/`                    |
+| [A Window in Winter](apps/a-window-in-winter/) | Interactive winter streetscape | `/a-window-in-winter/` |
+| [plonko](apps/plonko/README.md)                | Implemented playable work      | `/plonko/`             |
+| [Tiny Studio](apps/tiny-studio/README.md)      | Nonplayable workshop entrance  | `/tiny-studio/`        |
+| [Peel the Aurora](apps/peel-the-aurora/)       | Interactive WebGPU foil        | `/peel-the-aurora/`    |
+| [Pocket Arcade](apps/pocket-arcade/README.md)  | Playable experimental handheld | `/pocket-arcade/`      |
+| [Mechanical Keyboard](apps/keyboard/)          | Playable keyboard exhibit      | `/keyboard/`           |
 
 plonko includes free play, listen and challenge modes, keyboard and touch input, sustain, volume, mute, key labels and settings. Pocket Arcade includes Rhythm Rush, Pixel Racer, and Mini Puzzle. Mechanical Keyboard is a playable keyboard exhibit; Tiny Studio is still a nonplayable workshop preview. The production site is [ouuo.dev](https://ouuo.dev/).
 
@@ -28,7 +29,7 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio) and 5176 (Pocket Arcade). Ports are strict: stop the conflicting process if a port is occupied.
+Open the collection at `http://localhost:5173`. The other dev servers run on 5174 (plonko), 5175 (Tiny Studio) 5176 (Pocket Arcade), 5177 (Mechanical Keyboard) and 5179 (A Window in Winter). Ports are strict: stop the conflicting process if a port is occupied.
 
 To run only the collection and its lazy-loaded exhibits:
 

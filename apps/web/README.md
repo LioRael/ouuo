@@ -1,6 +1,6 @@
 # ouuo collection
 
-The collection website presents plonko and two explicitly nonplayable workshop entrances. It lazy-imports each exhibit's workspace `App` export, so one deployment serves the whole collection without separate exhibit servers.
+The collection includes plonko, Pocket Arcade, Peel the Aurora, A Window in Winter and a preview of Tiny Studio. It lazy-imports each exhibit's workspace `App` export, so one deployment serves the whole collection without separate exhibit servers.
 
 ## Develop
 
@@ -11,7 +11,7 @@ pnpm install --frozen-lockfile
 pnpm --filter @ouuo/web dev
 ```
 
-Open `http://localhost:5173`. Routes are `/`, `/plonko/`, `/tiny-studio/` and `/pocket-arcade/`. Existing `/glass-piano/` links still open plonko. There is no public deployment URL yet.
+Open `http://localhost:5173`. Routes are `/`, `/a-window-in-winter/`, `/plonko/`, `/peel-the-aurora/`, `/tiny-studio/` and `/pocket-arcade/`. Existing `/glass-piano/` links still open plonko.
 
 ## Build and deploy
 

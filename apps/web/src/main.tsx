@@ -4,6 +4,7 @@ import { createRoot } from 'react-dom/client'
 import '@ouuo/shared/base.css'
 import App from './App'
 
+const Winter = lazy(() => import('@ouuo/a-window-in-winter'))
 const Piano = lazy(() => import('@ouuo/plonko'))
 const Aurora = lazy(() => import('@ouuo/peel-the-aurora'))
 const Studio = lazy(() => import('@ouuo/tiny-studio'))
@@ -12,6 +13,7 @@ const path = window.location.pathname
   .replace(/\/$/, '')
   .replace(/^\/glass-piano$/, '/plonko')
 const titles: Record<string, string> = {
+  '/a-window-in-winter': 'A Window in Winter · ouuo',
   '/plonko': 'plonko · ouuo',
   '/peel-the-aurora': 'Peel the Aurora · ouuo',
   '/tiny-studio': 'Tiny Studio · ouuo workshop',
@@ -43,7 +45,9 @@ class ExhibitBoundary extends Component<
 }
 
 const exhibit =
-  path === '/plonko' ? (
+  path === '/a-window-in-winter' ? (
+    <Winter />
+  ) : path === '/plonko' ? (
     <Piano />
   ) : path === '/tiny-studio' ? (
     <Studio />

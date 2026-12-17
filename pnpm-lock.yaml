@@ -206,6 +206,15 @@ importers:
         specifier: ^5.1.0
         version: 5.1.0(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6))
 
+  apps/a-window-in-winter:
+    dependencies:
+      react:
+        specifier: ^19.3.1
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.3.1
+        version: 19.3.1(react@19.3.1)
+
   apps/keyboard:
     dependencies:
       '@ouuo/shared':
@@ -311,6 +320,9 @@ importers:
 
   apps/web:
     dependencies:
+      '@ouuo/a-window-in-winter':
+        specifier: workspace:*
+        version: link:../a-window-in-winter
       '@ouuo/peel-the-aurora':
         specifier: workspace:*
         version: link:../peel-the-aurora
