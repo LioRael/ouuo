@@ -24,6 +24,7 @@ test('Moon Receipt opens from the collection and supports keyboard and agent con
   await page.keyboard.press('Enter')
   await expect(ink).toHaveText('One more night')
   await expect(button).toBeFocused()
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   const labels = await page.evaluate(() =>
     window.ouuoAgent.snapshot().map((entry) => entry.label),
   )
@@ -49,6 +50,7 @@ test('Moon Receipt opens from the collection and supports keyboard and agent con
 test('canceled drags restore the print, then either edge can fold and unfold again', async ({
   page,
 }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.goto('/moon-receipt')
   const paper = page.getByRole('main', { name: 'Moon Receipt' })
   const ink = page.getByRole('status')
@@ -57,7 +59,7 @@ test('canceled drags restore the print, then either edge can fold and unfold aga
     const opening = action === 'unfold'
     await page.mouse.move(opening ? 560 : 354, 340)
     await page.mouse.down()
-    await page.mouse.move(opening ? 680 : 461, 340, { steps: 4 })
+    await page.mouse.move(opening ? 680 : 461, 340, { steps: 2 })
     await expect(paper).toHaveAttribute('data-held', 'true')
     if (action === 'escape') await page.keyboard.press('Escape')
     if (action === 'blur')

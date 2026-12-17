@@ -52,8 +52,8 @@ export function mountReceipt(
     draw()
   }
   function update(now: number) {
-    frame = 0
-    const dt = clamp((now - lastTime) / 1000, 0.006, 0.055)
+    // Account for slow frames without counting idle time toward the next fold.
+    const dt = Math.max((now - lastTime) / 1000, 0.006)
     lastTime = now
     amount +=
       (target - amount) *
@@ -70,10 +70,12 @@ export function mountReceipt(
       report()
     }
     draw()
-    if (amount !== target) request()
+    frame = amount !== target ? requestAnimationFrame(update) : 0
   }
   function request() {
-    if (!frame) frame = requestAnimationFrame(update)
+    if (frame) return
+    lastTime = performance.now()
+    frame = requestAnimationFrame(update)
   }
   function local(x: number, y: number) {
     const X = (x - width / 2) / scale,
