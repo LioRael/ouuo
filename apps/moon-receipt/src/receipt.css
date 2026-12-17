@@ -21,8 +21,7 @@
   font:
     13px -apple-system,
     BlinkMacSystemFont,
-    'PingFang SC',
-    'Microsoft Yahei',
+    system-ui,
     sans-serif;
   user-select: none;
   -webkit-user-select: none;
@@ -63,9 +62,6 @@
     white-space: nowrap;
     transition: opacity 0.45s;
     color: #bfbeb9;
-  }
-  & .hint:lang(zh) {
-    letter-spacing: 0.16em;
   }
   & button svg {
     width: 16px;

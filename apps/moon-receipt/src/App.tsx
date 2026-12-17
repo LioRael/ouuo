@@ -17,21 +17,8 @@ export default function App() {
     revealed: false,
     dragging: false,
   })
-  const zh = navigator.language.startsWith('zh')
-  const hint = folded
-    ? zh
-      ? '向外拖动展开'
-      : 'Pull outward'
-    : zh
-      ? '从任一侧向内拖动'
-      : 'Drag either side in'
-  const action = folded
-    ? zh
-      ? '展开小票'
-      : 'Unfold receipt'
-    : zh
-      ? '折叠小票'
-      : 'Fold receipt'
+  const hint = folded ? 'Drag outward to unfold' : 'Drag either edge inward'
+  const action = folded ? 'Unfold receipt' : 'Fold receipt'
   const toggle = () => game.current?.toggle()
   const reset = () => game.current?.reset()
   useShortcut('r', reset)
@@ -66,7 +53,6 @@ export default function App() {
     <main
       className="moon-receipt"
       aria-label="Moon Receipt"
-      lang={zh ? 'zh' : 'en'}
       data-folded={folded}
       data-quiet={revealed && !folded}
       data-held={dragging}
@@ -77,11 +63,7 @@ export default function App() {
         aria-label={`Moon Mart · ${revealed ? 'One more night' : 'Mineral water'} · $11.10`}
       />
       {status === 'failed' && (
-        <p role="alert">
-          {zh
-            ? '请检查 WebGL 2 支持并重新载入。'
-            : 'Check WebGL 2 support and reload.'}
-        </p>
+        <p role="alert">Check WebGL 2 support and reload.</p>
       )}
       {status === 'ready' && (
         <>
@@ -102,12 +84,12 @@ export default function App() {
             className="reset"
             onClick={reset}
             aria-keyshortcuts="R"
-            title="R"
+            title="Reset (R)"
           >
             <svg aria-hidden="true" viewBox="0 0 20 20">
               <path d="M3 4v5h5M3.2 8.5A7 7 0 1 1 4 14" />
             </svg>
-            {zh ? '重置' : 'Reset'}
+            Reset
           </Button>
           <output>{revealed ? 'One more night' : 'Mineral water'}</output>
         </>

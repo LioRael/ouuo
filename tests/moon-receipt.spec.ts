@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test'
-test.use({ viewport: { width: 960, height: 720 }, locale: 'en-US' })
+test.use({ viewport: { width: 960, height: 720 }, locale: 'zh-TW' })
 
 test('Moon Receipt opens from the collection and supports keyboard and agent controls', async ({
   page,
@@ -15,11 +15,13 @@ test('Moon Receipt opens from the collection and supports keyboard and agent con
     exact: true,
   })
   const ink = page.getByRole('status')
-  await expect(button).toBeVisible()
+  await expect(button).toHaveText('Drag either edge inward')
+  await expect(page.getByRole('button', { name: 'Reset' })).toHaveText('Reset')
   await page.keyboard.press('Tab')
   await expect(button).toBeFocused()
   await page.keyboard.press('Space')
   await expect(unfold).toBeFocused()
+  await expect(unfold).toHaveText('Drag outward to unfold')
   await expect(ink).toHaveText('Mineral water')
   await page.keyboard.press('Enter')
   await expect(ink).toHaveText('One more night')
