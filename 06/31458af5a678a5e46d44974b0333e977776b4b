@@ -1,0 +1,23 @@
+apps/moon-receipt/src/App.tsx
+  s_8fbfacb06ff1bd::t_b7ab084452b7c1 20-21,66,87,92
+apps/moon-receipt/src/receipt.css
+  s_8fbfacb06ff1bd::t_499e1ac25c21e7 24
+tests/moon-receipt.spec.ts
+  s_8fbfacb06ff1bd::t_816414dff60178 2,18-19,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0631458af5a678a5e46d44974b0333e977776b4b",
+  "prompts": {},
+  "sessions": {
+    "s_8fbfacb06ff1bd": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2854b-0f43-70f2-a7a3-afe564364aad",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "LioRael <leo@lenso.dev>"
+    }
+  }
+}
